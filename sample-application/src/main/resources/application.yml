@@ -18,6 +18,6 @@ app:
   security:
     jwt:
       secret: mQ8vR1tU9xAaF7sKd2LpW4zXe6YhN3jC0oVbQ5gTf8MiR2kS1JwL7nZ9XcB4hTq
-      token-expiration: 86400000 #24-hr Validity
+      expiration: 86400000 #24-hr Validity
 server:
   port: 8083

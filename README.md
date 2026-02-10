@@ -110,7 +110,7 @@ app:
 ```
 
 ### Running The Application
-1. Change directory to sample application directory by running `cd sample-application`.
+1. From project root directory, change directory to sample application directory by running `cd sample-application`.
 2. Run `mvn spring-boot:run` or `java -jar target/sample-application-1.0.0.jar` to start the application.
 3. After executing the command, the application runs on http://localhost:8083
 
@@ -140,22 +140,19 @@ Response: `OK`.
 
 2. Authenticate / Login User
 ```
-curl -X 'POST' \
-    'http://localhost:8083/auth/login' \
-    -H 'Content-Type: application/json' \
-    -d '{
-          "username": "alice",
-          "password": "password123" 
-      }'
+curl --location 'http://localhost:8083/auth/login' \
+--header 'Content-Type: application/json' \
+--data '{
+    "username": "alice",
+    "password": "password123"
+}'
 ```
-Response: `{ "access_token": <JWT_TOKEN>}`
+Response: `{ "access_token": <JWT_TOKEN> }`
 
 3. Protected Endpoint with JWT on `http://localhost:8083/api/user/me`
 ```
-curl -X 'GET' \
-    'http://localhost:8083/api/user/me' \
-    -H 'Content-Type: application/json' \
-    -H 'Authorization: Bearer <JWT_TOKEN>'
+curl --location 'http://localhost:8083/api/user/me' \
+--header 'Authorization: Bearer <JWT_TOKEN>'
 ```
 Response: `Authenticated user`
 
