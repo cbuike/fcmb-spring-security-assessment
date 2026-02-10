@@ -117,10 +117,10 @@ app:
 ---
 
 ### API Endpoints
-1. `http://localhost:8083/api/public/health` (Public Endpoint)
-2. `http://localhost:8083/auth/login` (Authentication Endpoint)
-3. `http://localhost:8083/api/public/health` (Protected Endpoint for authenticated users)
-4. `http://localhost:8083/api/admins/users` (Protected Endpoint for authenticated users with ADMIN Role)
+1. GET `http://localhost:8083/api/public/health` (Public Endpoint)
+2. POST `http://localhost:8083/auth/login` (Authentication Endpoint)
+3. GET `http://localhost:8083/api/user/me` (Protected Endpoint for authenticated users)
+4. GET `http://localhost:8083/api/admins/users` (Protected Endpoint for authenticated users with ADMIN Role)
 
 
 ### API Testing
@@ -158,15 +158,13 @@ Response: `Authenticated user`
 
 4. Protected Endpoint with JWT for Users with Admin Role on `http://localhost:8083/api/admins/users`
 ```
-curl -X 'GET' \
-    'http://localhost:8083/api/admin/users' \
-    -H 'Content-Type: application/json' \
-    -H 'Authorization: Bearer <ALICE_JWT_TOKEN>'
+curl --location 'http://localhost:8083/api/admin/users' \
+--header 'Authorization: Bearer <JWT_TOKEN>'
 ```
 Response: `Admin users list`
 
 Note: when you make use of Bob's JWT to Access  `http://localhost:8083/api/admins/users`, you will get a 403 forbidden error because
-Bob isn't a user with Role of Admin.
+Bob isn't a user with Role of Admin, use JWT of Alice instead.
 
 ---
 
