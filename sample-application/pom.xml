@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.assessement</groupId>
-        <artifactId>security-parent</artifactId>
+        <artifactId>fcmb-spring-security-assessment</artifactId>
         <version>1.0.0</version>
     </parent>
 
