@@ -11,9 +11,9 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-import com.assessement.security.config.security.JwtService;
-import com.assessement.security.dto.AuthenticationRequest;
-import com.assessement.security.model.User;
+import com.assessement.starter.config.security.JwtService;
+import com.assessement.starter.dto.AuthenticationRequest;
+import com.assessement.starter.model.User;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

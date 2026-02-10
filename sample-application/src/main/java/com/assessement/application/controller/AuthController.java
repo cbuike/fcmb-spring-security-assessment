@@ -1,9 +1,9 @@
 
 package com.assessement.application.controller;
 
-import com.assessement.security.dto.AuthenticationRequest;
-import com.assessement.security.dto.AuthenticationResponse;
-import com.assessement.security.service.AuthenticationService;
+import com.assessement.starter.dto.AuthenticationRequest;
+import com.assessement.starter.dto.AuthenticationResponse;
+import com.assessement.starter.service.AuthenticationService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;

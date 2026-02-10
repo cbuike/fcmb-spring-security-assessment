@@ -5,9 +5,9 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-import com.assessement.security.config.security.JwtService;
-import com.assessement.security.model.Role;
-import com.assessement.security.model.User;
+import com.assessement.starter.config.security.JwtService;
+import com.assessement.starter.model.Role;
+import com.assessement.starter.model.User;
 import java.util.List;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

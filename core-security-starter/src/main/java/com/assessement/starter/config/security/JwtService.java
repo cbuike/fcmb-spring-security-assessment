@@ -27,10 +27,10 @@ public class JwtService {
                 .claim("username", user.getUsername())
                 .claim("userId", user.getId())
                 .claim("roles", authorities)
-                .claim("expiry", jwtProperties.getTokenExpiration())
+                .claim("expiry", jwtProperties.getExpiration())
                 .setSubject(user.getUsername())
                 .setIssuedAt(new Date())
-                .setExpiration(new Date(System.currentTimeMillis() + jwtProperties.getTokenExpiration()))
+                .setExpiration(new Date(System.currentTimeMillis() + jwtProperties.getExpiration()))
                 .signWith(getSigningKey(), SignatureAlgorithm.HS256)
                 .compact();
     }
