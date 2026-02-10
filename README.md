@@ -101,6 +101,8 @@ From the root directory:
 ### Configuration
 JWT configuration in application.yml of sample-application can be 
 overridden by your preferred values for secret and tokenExpiration.
+
+Overriding is important incase your secret key gets leaked or known
 ```
 app:
   security:
@@ -156,7 +158,7 @@ curl --location 'http://localhost:8083/api/user/me' \
 ```
 Response: `Authenticated user`
 
-4. Protected Endpoint with JWT for Users with Admin Role (Role based authorization) on `http://localhost:8083/api/admins/users`
+4. Protected Endpoint with JWT for Users with Admin Role (Role based authorization) on `http://localhost:8083/api/admin/users`
 ```
 curl --location 'http://localhost:8083/api/admin/users' \
 --header 'Authorization: Bearer <JWT_TOKEN>'
