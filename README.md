@@ -121,6 +121,12 @@ app:
 ### API Endpoints
 1. GET `http://localhost:8083/api/public/health` (Public Endpoint)
 2. POST `http://localhost:8083/auth/login` (Authentication Endpoint)
+```
+  { 
+    "username": "alice",
+    "password": "password123"
+   }
+```
 3. GET `http://localhost:8083/api/user/me` (Protected Endpoint for authenticated users)
 4. GET `http://localhost:8083/api/admin/users` (Protected Endpoint for Role based Authorization)
 
