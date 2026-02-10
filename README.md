@@ -112,15 +112,15 @@ app:
 ### Running The Application
 1. Change directory to sample application directory by running `cd sample-application`.
 2. Run `mvn spring-boot:run` or `java -jar target/sample-application-1.0.0.jar` to start the application.
-3. After executing the command, the application runs on http://localhost:8080
+3. After executing the command, the application runs on http://localhost:8083
 
 ---
 
 ### API Endpoints
-1. `http://localhost:8080/api/public/health` (Public Endpoint)
-2. `http://localhost:8080/auth/login` (Authentication Endpoint)
-3. `http://localhost:8080/api/public/health` (Protected Endpoint for authenticated users)
-4. `http://localhost:8080/api/admins/users` (Protected Endpoint for authenticated users with ADMIN Role)
+1. `http://localhost:8083/api/public/health` (Public Endpoint)
+2. `http://localhost:8083/auth/login` (Authentication Endpoint)
+3. `http://localhost:8083/api/public/health` (Protected Endpoint for authenticated users)
+4. `http://localhost:8083/api/admins/users` (Protected Endpoint for authenticated users with ADMIN Role)
 
 
 ### API Testing
@@ -134,14 +134,14 @@ Preloaded Users with Roles
 
 1. Public Endpoint Url
 ```
- curl -X 'GET' http://localhost:8080/api/public/health
+ curl -X 'GET' http://localhost:8083/api/public/health
 ```
 Response: `OK`.
 
 2. Authenticate / Login User
 ```
 curl -X 'POST' \
-    'http://localhost:8080/auth/login' \
+    'http://localhost:8083/auth/login' \
     -H 'Content-Type: application/json' \
     -d '{
           "username": "alice",
@@ -150,25 +150,25 @@ curl -X 'POST' \
 ```
 Response: `{ "access_token": <JWT_TOKEN>}`
 
-3. Protected Endpoint with JWT on `http://localhost:8080/api/user/me`
+3. Protected Endpoint with JWT on `http://localhost:8083/api/user/me`
 ```
 curl -X 'GET' \
-    'http://localhost:8080/api/user/me' \
+    'http://localhost:8083/api/user/me' \
     -H 'Content-Type: application/json' \
     -H 'Authorization: Bearer <JWT_TOKEN>'
 ```
 Response: `Authenticated user`
 
-4. Protected Endpoint with JWT for Users with Admin Role on `http://localhost:8080/api/admins/users`
+4. Protected Endpoint with JWT for Users with Admin Role on `http://localhost:8083/api/admins/users`
 ```
 curl -X 'GET' \
-    'http://localhost:8080/api/admin/users' \
+    'http://localhost:8083/api/admin/users' \
     -H 'Content-Type: application/json' \
     -H 'Authorization: Bearer <ALICE_JWT_TOKEN>'
 ```
 Response: `Admin users list`
 
-Note: when you make use of Bob's JWT to Access  `http://localhost:8080/api/admins/users`, you will get a 403 forbidden error because
+Note: when you make use of Bob's JWT to Access  `http://localhost:8083/api/admins/users`, you will get a 403 forbidden error because
 Bob isn't a user with Role of Admin.
 
 ---
