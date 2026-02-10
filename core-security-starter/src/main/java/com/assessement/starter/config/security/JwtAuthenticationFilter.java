@@ -1,4 +1,4 @@
-package com.assessement.security.config.security;
+package com.assessement.starter.config.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

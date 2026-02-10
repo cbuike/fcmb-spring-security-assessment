@@ -1,6 +1,6 @@
-package com.assessement.security.config.security;
+package com.assessement.starter.config.security;
 
-import com.assessement.security.model.User;
+import com.assessement.starter.model.User;
 import io.jsonwebtoken.JwtException;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.SignatureAlgorithm;

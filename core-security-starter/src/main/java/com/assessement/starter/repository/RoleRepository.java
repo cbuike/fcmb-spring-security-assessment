@@ -1,6 +1,6 @@
-package com.assessement.security.repository;
+package com.assessement.starter.repository;
 
-import com.assessement.security.model.Role;
+import com.assessement.starter.model.Role;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

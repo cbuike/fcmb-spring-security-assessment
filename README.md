@@ -13,19 +13,36 @@ This project demonstrates a **reusable authentication and authorization system**
 - [Configuration](#configuration)
 - [Running the Application](#running-the-application)
 - [API Endpoints](#api-endpoints)
-- [Testing](#testing)
+- [API Testing](#api-testing)
 - [Design Decisions](#design-decisions)
-- [Future Improvements](#future-improvements)
 
 ---
 
 ## Project Structure
 ```
-spring-security-multi-module/
-├── core-security-starter/ # Reusable authentication & authorization library
-├── sample-application/ # Sample Spring Boot application consuming the starter
-├── pom.xml # Parent Maven POM
-└── README.md
+fcmb-spring-security-assessment
+├── pom.xml                         # Parent Maven POM (dependency & module management)
+├── mvnw / mvnw.cmd                 # Maven Wrapper scripts
+├── HELP.md                         # Spring Boot help documentation
+├── README.md                       # Project documentation
+│
+├── core-security-starter/          # Reusable security starter module
+│   ├── pom.xml                     # Starter module POM
+│   └── src/
+│       └── main/
+│           └── java/               # Security configs, filters, utilities, shared logic
+│
+├── sample-application/             # Main Spring Boot application
+│   ├── pom.xml                     # Application module POM
+│   └── src/
+│       ├── main/
+│       │   ├── java/               # Controllers, services, repositories, domain logic
+│       │   └── resources/          # application.yml/properties and static resources
+│       └── test/
+│           └── java/               # Unit and integration tests
+│
+└── .mvn/
+    └── wrapper/                    # Maven Wrapper configuration
 ```
 
 ---
@@ -38,6 +55,7 @@ spring-security-multi-module/
 - H2 In-Memory Database
 - JWT (JSON Web Tokens)
 - Maven
+- Flyway Migration
 - Lombok
 - MockMvc / JUnit 5 for testing
 
@@ -88,10 +106,10 @@ app:
   security:
     jwt:
       secret: yourSecret
-      token-expiration: 3600000 # 1 hour in milliseconds
+      expiration: 3600000 # 1 hour in milliseconds
 ```
 
-### Running the Project
+### Running The Application
 1. Change directory to sample application directory by running `cd sample-application`.
 2. Run `mvn spring-boot:run` or `java -jar target/sample-application-1.0.0.jar` to start the application.
 3. After executing the command, the application runs on http://localhost:8080
@@ -105,7 +123,8 @@ app:
 4. `http://localhost:8080/api/admins/users` (Protected Endpoint for authenticated users with ADMIN Role)
 
 
-## API Testing with Curl
+### API Testing
+Testing with Curl
 
 Preloaded Users with Roles
 ```
@@ -154,7 +173,7 @@ Bob isn't a user with Role of Admin.
 
 ---
 
-## Design Decisions & Trade-Offs
+### Design Decisions
 
 ### Modular Architecture
 

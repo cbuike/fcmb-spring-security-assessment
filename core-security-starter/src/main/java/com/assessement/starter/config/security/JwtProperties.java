@@ -1,4 +1,4 @@
-package com.assessement.security.config.security;
+package com.assessement.starter.config.security;
 
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;

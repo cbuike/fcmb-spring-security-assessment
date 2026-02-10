@@ -1,10 +1,10 @@
-package com.assessement.security.service.impl;
+package com.assessement.starter.service.impl;
 
-import com.assessement.security.config.security.JwtService;
-import com.assessement.security.dto.AuthenticationRequest;
-import com.assessement.security.dto.AuthenticationResponse;
-import com.assessement.security.model.User;
-import com.assessement.security.service.AuthenticationService;
+import com.assessement.starter.config.security.JwtService;
+import com.assessement.starter.dto.AuthenticationRequest;
+import com.assessement.starter.dto.AuthenticationResponse;
+import com.assessement.starter.model.User;
+import com.assessement.starter.service.AuthenticationService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.security.authentication.AuthenticationManager;

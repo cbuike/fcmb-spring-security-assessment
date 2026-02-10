@@ -1,4 +1,4 @@
-package com.assessement.security.model;
+package com.assessement.starter.model;
 
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;

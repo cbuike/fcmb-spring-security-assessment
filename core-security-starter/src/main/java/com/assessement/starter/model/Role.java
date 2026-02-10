@@ -1,4 +1,4 @@
-package com.assessement.security.model;
+package com.assessement.starter.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Entity;

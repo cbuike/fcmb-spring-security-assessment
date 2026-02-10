@@ -1,4 +1,4 @@
-package com.assessement.security.dto;
+package com.assessement.starter.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

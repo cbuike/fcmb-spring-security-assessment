@@ -1,6 +1,6 @@
-package com.assessement.security.service.impl;
+package com.assessement.starter.service.impl;
 
-import com.assessement.security.repository.UserRepository;
+import com.assessement.starter.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.security.core.userdetails.UserDetails;

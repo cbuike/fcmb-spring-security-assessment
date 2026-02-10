@@ -1,7 +1,7 @@
-package com.assessement.security.service;
+package com.assessement.starter.service;
 
-import com.assessement.security.dto.AuthenticationRequest;
-import com.assessement.security.dto.AuthenticationResponse;
+import com.assessement.starter.dto.AuthenticationRequest;
+import com.assessement.starter.dto.AuthenticationResponse;
 
 public interface AuthenticationService {
     AuthenticationResponse login(AuthenticationRequest request);
