@@ -149,14 +149,14 @@ curl --location 'http://localhost:8083/auth/login' \
 ```
 Response: `{ "access_token": <JWT_TOKEN> }`
 
-3. Protected Endpoint with JWT on `http://localhost:8083/api/user/me`
+3. Protected Endpoint with JWT (Method Level Access Control) on `http://localhost:8083/api/user/me`
 ```
 curl --location 'http://localhost:8083/api/user/me' \
 --header 'Authorization: Bearer <JWT_TOKEN>'
 ```
 Response: `Authenticated user`
 
-4. Protected Endpoint with JWT for Users with Admin Role on `http://localhost:8083/api/admins/users`
+4. Protected Endpoint with JWT for Users with Admin Role (Role based authorization) on `http://localhost:8083/api/admins/users`
 ```
 curl --location 'http://localhost:8083/api/admin/users' \
 --header 'Authorization: Bearer <JWT_TOKEN>'
